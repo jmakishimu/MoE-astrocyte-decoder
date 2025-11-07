@@ -1,0 +1,45 @@
+# 1. Project-specific outputs from your script
+# These are the main directories your script saves models, logs, and plots to.
+/results_decoder/
+/logs_decoder/
+/ablation_plots_decoder/
+
+# 2. Python & Virtual Environments
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environment folders
+venv/
+env/
+.venv/
+.env/
+
+# Ignore package metadata
+*.egg-info/
+.pytest_cache/
+
+# 3. ML / Data / IDE / OS Files
+# Ignore local caches (e.g., from Hugging Face 'datasets')
+.cache/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore common ML logging folders (like Weights & Biases)
+wandb/
+
+# Ignore common log files
+*.log
+
+# Ignore IDE settings folders
+.vscode/
+.idea/
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
